@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mid Fade Haircut Guide — Styles, Upkeep & Face-Shape Pairings</title>
+<meta name="description" content="A practical guide to the mid fade: how it sits on the head, the variations worth asking for, which face shapes it flatters, and how to keep the line sharp between cuts.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@500;700;800&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#16120E;
+    --paper:#ECE3D2;
+    --paper-2:#E3D7C0;
+    --brass:#B0742A;
+    --oxblood:#6B2A2A;
+    --slate:#56514A;
+    --line:#C9BBA0;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{
+    background:var(--paper);
+    color:var(--ink);
+    font-family:"Newsreader",Georgia,serif;
+    font-size:18px;
+    line-height:1.65;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:760px;margin:0 auto;padding:0 22px}
+
+  /* ---- Hero ---- */
+  header.hero{
+    border-bottom:2px solid var(--ink);
+    padding:54px 0 0;
+    position:relative;
+    overflow:hidden;
+  }
+  .eyebrow{
+    font-family:"Big Shoulders Display",sans-serif;
+    font-weight:700;
+    letter-spacing:.22em;
+    text-transform:uppercase;
+    font-size:.78rem;
+    color:var(--brass);
+  }
+  h1{
+    font-family:"Big Shoulders Display",sans-serif;
+    font-weight:800;
+    font-size:clamp(2.8rem,9vw,5.2rem);
+    line-height:.92;
+    letter-spacing:-.01em;
+    text-transform:uppercase;
+    margin:.18em 0 .35em;
+  }
+  .lede{font-size:1.18rem;color:var(--slate);max-width:54ch;margin-bottom:34px}
+  /* signature: the fade strip */
+  .fade-strip{
+    height:14px;width:100%;
+    background:linear-gradient(90deg,
+      var(--ink) 0%, var(--ink) 22%,
+      #3a2f24 40%, #6e5a44 58%,
+      #a98e68 74%, var(--paper-2) 92%);
+  }
+
+  /* ---- Body ---- */
+  main{padding:46px 0 0}
+  section{margin-bottom:44px}
+  h2{
+    font-family:"Big Shoulders Display",sans-serif;
+    font-weight:700;
+    text-transform:uppercase;
+    letter-spacing:.04em;
+    font-size:1.75rem;
+    margin-bottom:.5em;
+    display:flex;align-items:baseline;gap:.6rem;
+  }
+  h2 .num{
+    color:var(--brass);
+    font-size:1rem;
+    letter-spacing:.1em;
+  }
+  p{margin-bottom:1.05em}
+  a{color:var(--oxblood);text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1.5px}
+  a:hover{color:var(--brass)}
+  strong{font-weight:500}
+
+  .grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:14px;
+    margin:8px 0 4px;
+  }
+  .card{
+    border:1px solid var(--line);
+    background:var(--paper-2);
+    padding:16px 18px;
+  }
+  .card h3{
+    font-family:"Big Shoulders Display",sans-serif;
+    font-weight:700;
+    text-transform:uppercase;
+    letter-spacing:.03em;
+    font-size:1.1rem;
+    margin-bottom:.3em;
+  }
+  .card p{font-size:.96rem;color:var(--slate);margin:0}
+
+  .pair{list-style:none}
+  .pair li{
+    border-bottom:1px solid var(--line);
+    padding:13px 0;
+    display:flex;gap:14px;align-items:baseline;
+  }
+  .pair li b{
+    font-family:"Big Shoulders Display",sans-serif;
+    text-transform:uppercase;letter-spacing:.04em;
+    min-width:120px;color:var(--ink);font-weight:700;font-size:.95rem;
+  }
+  .pair li span{color:var(--slate);font-size:.98rem}
+
+  details{border-bottom:1px solid var(--line);padding:14px 0}
+  summary{
+    font-family:"Big Shoulders Display",sans-serif;
+    font-weight:700;text-transform:uppercase;letter-spacing:.03em;
+    font-size:1.02rem;cursor:pointer;list-style:none;
+    display:flex;justify-content:space-between;gap:12px;
+  }
+  summary::-webkit-details-marker{display:none}
+  summary::after{content:"+";color:var(--brass);font-size:1.3rem;line-height:1}
+  details[open] summary::after{content:"–"}
+  details p{margin:.7em 0 0;color:var(--slate);font-size:.98rem}
+
+  /* ---- CTA ---- */
+  .cta{
+    background:var(--ink);
+    color:var(--paper);
+    padding:38px 30px;
+    margin:8px 0 0;
+    text-align:center;
+  }
+  .cta h2{color:var(--paper);justify-content:center}
+  .cta p{color:#cdbfa6;max-width:48ch;margin:0 auto 22px}
+  .cta a.btn{
+    display:inline-block;
+    font-family:"Big Shoulders Display",sans-serif;
+    font-weight:800;text-transform:uppercase;letter-spacing:.08em;
+    background:var(--brass);color:var(--ink);
+    text-decoration:none;padding:14px 30px;
+    border:2px solid var(--brass);
+  }
+  .cta a.btn:hover{background:transparent;color:var(--brass)}
+
+  footer{
+    border-top:2px solid var(--ink);
+    margin-top:48px;padding:26px 0 60px;
+    font-size:.9rem;color:var(--slate);
+  }
+  footer a{color:var(--oxblood)}
+
+  @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  @media (max-width:520px){
+    body{font-size:17px}
+    .pair li{flex-direction:column;gap:2px}
+    .pair li b{min-width:0}
+  }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <span class="eyebrow">Barbering Notes · Cuts &amp; Upkeep</span>
+    <h1>The Mid<br>Fade, Read<br>Line by Line</h1>
+    <p class="lede">A fade that starts halfway up the side — sharp enough to notice, soft enough to live with. Here's how it actually works.</p>
+  </div>
+  <div class="fade-strip" aria-hidden="true"></div>
+</header>
+
+<main class="wrap">
+
+  <section>
+    <p>Walk into any shop today and ask what's getting requested most, and you'll keep hearing the same answer. The <a href="https://mid-fade.com/">mid fade haircut men</a> reach for again and again has quietly become the default — the cut that flatters without shouting, that suits an office and a Friday night with equal ease. This guide breaks down where the fade sits, what to ask for, and how to keep it looking like the day you left the chair.</p>
+  </section>
+
+  <section id="what">
+    <h2><span class="num">01</span> Where the line sits</h2>
+    <p>A fade is just a gradient in your hair — long up top, blending down to skin near the bottom. What separates a low, mid, and high fade is simply <strong>where that blend begins</strong>. The mid fade starts its taper around the temple, roughly level with the middle of your ear, then works downward.</p>
+    <p>That placement is the whole appeal. It's high enough to give the cut shape and contrast, but it leaves the upper sides intact, so the look reads balanced rather than severe. It's the middle road — and the middle road, in this case, is where most heads land best.</p>
+  </section>
+
+  <section id="why">
+    <h2><span class="num">02</span> Why it gets picked</h2>
+    <div class="grid">
+      <div class="card"><h3>Plays Nice</h3><p>Pairs with almost any length on top — crop, quiff, textured fringe, or a simple comb-over.</p></div>
+      <div class="card"><h3>Frames the Face</h3><p>The taper draws the eye upward and adds definition along the jaw and temples.</p></div>
+      <div class="card"><h3>Low Drama</h3><p>Smart enough for work, relaxed enough for weekends. No styling gymnastics required.</p></div>
+      <div class="card"><h3>Easy to Brief</h3><p>"Mid fade, scissors on top" is a request any barber understands instantly.</p></div>
+    </div>
+  </section>
+
+  <section id="variations">
+    <h2><span class="num">03</span> Variations worth naming</h2>
+    <ul class="pair">
+      <li><b>Mid Skin</b><span>Blends all the way down to bare skin for maximum contrast and a crisp finish.</span></li>
+      <li><b>Mid Taper</b><span>Stops short of skin, leaving a whisper of length — softer, more forgiving as it grows out.</span></li>
+      <li><b>Mid Burst</b><span>Curves around the ear in a fan shape, popular with textured and curly tops.</span></li>
+      <li><b>Mid + Line-Up</b><span>Adds a sharp edge along the hairline for a defined, deliberate front.</span></li>
+      <li><b>Mid + Part</b><span>A razor-drawn parting beside the fade — clean structure, vintage nod.</span></li>
+    </ul>
+  </section>
+
+  <section id="faces">
+    <h2><span class="num">04</span> Matching it to your face</h2>
+    <ul class="pair">
+      <li><b>Round</b><span>Keep weight and height on top; the fade slims the sides and stretches the shape.</span></li>
+      <li><b>Square</b><span>Already balanced — a mid fade with a textured crop leans into the strong jaw.</span></li>
+      <li><b>Oval</b><span>The easy one. Almost any version works; choose by your hair's texture, not your face.</span></li>
+      <li><b>Long</b><span>Favour fuller sides and less height up top so the cut doesn't elongate further.</span></li>
+    </ul>
+  </section>
+
+  <section id="upkeep">
+    <h2><span class="num">05</span> Keeping it sharp</h2>
+    <p>A fade is at its best for about two weeks. After that the contrast starts to blur as the shortest sections grow back fastest. Most men book a tidy-up every <strong>two to three weeks</strong> if they want that fresh-from-the-chair edge to hold.</p>
+    <p>Between visits, the top is what you're managing. A light matte clay or paste gives hold without the wet shine, and a few seconds with a blow-dryer sets the shape far better than working product into flat, cold hair. The sides take care of themselves.</p>
+  </section>
+
+  <section id="faq">
+    <h2><span class="num">06</span> Quick answers</h2>
+    <details><summary>Mid or low fade — how do I choose?</summary><p>Go low if you want subtle and conservative; go mid if you want visible contrast that still feels easy. Mid is the safer pick for a first fade.</p></details>
+    <details><summary>Will it work with curly hair?</summary><p>Yes, and arguably better. The clean taper makes curls on top look intentional rather than overgrown. Ask for a mid burst variation.</p></details>
+    <details><summary>How short is the top?</summary><p>Entirely your call. The fade defines the sides; the top can be a buzz, a medium crop, or a longer quiff without breaking the look.</p></details>
+    <details><summary>Can I keep it without frequent barber visits?</summary><p>You can stretch it, but the sharp contrast fades fastest. If low-maintenance is the priority, a mid taper holds its look longer than a skin fade.</p></details>
+  </section>
+
+  <section class="cta">
+    <h2>See the Full Range</h2>
+    <p>Dozens of mid fade variations, photographed and broken down style by style.</p>
+    <a class="btn" href="https://mid-fade.com/">Browse the Mid Fade Guide</a>
+  </section>
+
+</main>
+
+<footer class="wrap">
+  <p>An independent grooming reference. For the complete photo library of cuts and variations, visit <a href="https://mid-fade.com/">mid-fade.com</a>.</p>
+</footer>
+
+</body>
+</html>
